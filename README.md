@@ -15,8 +15,8 @@
 
 | 平台 | 公测版本 | 下载类型 |
 | --- | --- | --- |
-| Windows x64 | R58 | EXE 安装包 |
-| macOS Apple Silicon（M 系列） | R95 | DMG 安装包 |
+| Windows x64 | R60 | ZIP，解压后运行安装程序 |
+| macOS Apple Silicon（M 系列） | R99 | DMG 安装包 |
 | Windows / Mac 共用 | ZeroSeven 0.3.0 | 独立 .petpack |
 
 
@@ -29,7 +29,7 @@
 Meet ZeroSeven, a little desktop cat who lives on your desktop. Hover over the Dock to reveal its menus; move the pointer away to give ZeroSeven the desktop again. The two-pet image above illustrates the visit feature; it is not recorded footage.
 
 
-[Download the public beta](../../releases/tag/desktop-beta-20261209-r58-r95). Install Petwello, then select **Add Pet** and import the separate ZeroSeven .petpack. One petpack works on both Windows and Apple Silicon Macs. The Mac beta is not notarized.
+[Download the public beta](../../releases/tag/desktop-beta-20261209-r58-r95). On Windows, extract the ZIP and run the installer. Install Petwello, then select **Add Pet** and import the separate ZeroSeven .petpack. One petpack works on both Windows and Apple Silicon Macs. The Mac beta is not notarized.
 
 
 Please [report bugs or share feedback](../../issues/new) with your OS and app version; remove private details from screenshots. This repository hosts public downloads and product documentation, not the application source code.
