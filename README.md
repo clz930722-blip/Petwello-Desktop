@@ -33,6 +33,22 @@
 
 短片来自早期 Windows 版本。好友接受邀请后，两只桌宠就可以在同一张桌面上一起玩。
 
+### 七段经典实录
+
+早期 Windows 实录，片中为旧版圆盘，当前版本使用两级菜单。
+
+| 片段 | 点开看实拍 |
+| --- | --- |
+| [大盘开合 ▶](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-01-dial.mp4) | 常用动作、好友和设置，都从这里进。 |
+| [吃饭时间 ▶](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-02-mealtime.mp4) | 先找到食盆，再低头开饭。 |
+| [桌面玩耍 ▶](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-03-playtime.mp4) | 转身、走跑，不是贴在角落的贴图。 |
+| [走走停停 ▶](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-04-stroll.mp4) | 它自己散步，大盘收在桌角。 |
+| [一键叫停 ▶](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-05-response.mp4) | 再点一次「玩耍」，它收步停下。 |
+| [送一句祝福 ▶](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-06-blessing.mp4) | 到屏幕中央送上「马到成功」。 |
+| [跳上窗沿 ▶](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-07-window.mp4) | 沿真实窗口顶端走动，关窗后跳回桌面。 |
+
+[![旧版控制盘展开与收起对照](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-Dial-Open-and-Compact.jpg)](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-Dial-Open-and-Compact.jpg)
+
 ### 与大模型对话
 
 在「设置」中配置「大模型接口」，再从程序坞打开「聊天」。请自备 API 密钥，费用以所选服务商的计费规则为准。
