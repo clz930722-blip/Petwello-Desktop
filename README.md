@@ -15,13 +15,27 @@
 
 | 平台 | 公测版本 | 下载类型 |
 | --- | --- | --- |
-| Windows x64 | R60 | ZIP，解压后运行安装程序 |
+| Windows x64 | [0.3.124.10](https://github.com/clz930722-blip/Petwello-Desktop/releases/download/desktop-beta-20261209-r58-r95/Petwello-Windows-x64-0.3.124.10-Beta.zip) | 未签名公测 ZIP，解压后运行安装程序 |
 | macOS Apple Silicon（M 系列） | R99 | DMG 安装包 |
 | Windows / Mac 共用 | ZeroSeven 0.3.0 | 独立 .petpack |
 
 
 **先装探窗，再点「加宠」导入 ZeroSeven 宠包。** Mac 公测版未经 Apple 公证。
 
+
+### 与大模型对话
+
+在「设置」中配置「大模型接口」，再从程序坞打开「聊天」。请自备 API 密钥，费用以所选服务商的计费规则为准。
+
+![探窗聊天界面示例，文字为演示编写](https://www.petwello.top/desktop-custom/media/Petwello-Chat-1248.png)
+
+### 宠灵占卜
+
+选择主题，摇出竹签。桌宠走近停稳后，点「一起揭签」，等它向你示意。桌宠在忙时可以直接点竹签。签文仅供娱乐。
+
+[![观看桌宠走入山水场景并陪主人揭签](https://www.petwello.top/desktop-custom/media/Petwello-Oracle-1248.jpg)](https://www.petwello.top/desktop-custom/media/Petwello-Oracle-1248.mp4)
+
+[52 秒实拍 · Windows 0.3.124.8 · 原速无声](https://www.petwello.top/desktop-custom/media/Petwello-Oracle-1248.mp4)
 
 ### English
 
