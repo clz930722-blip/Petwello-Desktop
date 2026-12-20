@@ -23,6 +23,16 @@
 **先装探窗，再点「加宠」导入 ZeroSeven 宠包。** Mac 公测版未经 Apple 公证。
 
 
+### 跟着 ZeroSeven 过一天
+
+| [散步去](https://www.petwello.top/desktop-custom/life-12410/walk.jpg) | [开饭了 ▶](https://www.petwello.top/desktop-custom/life-12410/ZeroSeven-Feeding-R58.mp4) | [喝口水 ▶](https://www.petwello.top/desktop-custom/life-12410/ZeroSeven-Drinking-Dock.mp4) | [趴一会儿](https://www.petwello.top/desktop-custom/life-12410/rest.jpg) |
+| --- | --- | --- | --- |
+| ![走向垫子](https://www.petwello.top/desktop-custom/life-12410/walk.jpg) | [![低头吃饭](https://www.petwello.top/desktop-custom/life-12410/ZeroSeven-Feeding-R58.jpg)](https://www.petwello.top/desktop-custom/life-12410/ZeroSeven-Feeding-R58.mp4) | [![凑到盆边喝水](https://www.petwello.top/desktop-custom/life-12410/ZeroSeven-Drinking-Dock.jpg)](https://www.petwello.top/desktop-custom/life-12410/ZeroSeven-Drinking-Dock.mp4) | ![垫上休息](https://www.petwello.top/desktop-custom/life-12410/rest.jpg) |
+
+[看菜单开合](https://www.petwello.top/desktop-custom/life-12410/Petwello-Dock-Controls.mp4) · [看完整桌面短片](https://www.petwello.top/desktop-custom/life-12410/Petwello-Dock-Showcase.mp4) · [好友串门示意图](https://www.petwello.top/desktop-custom/life-12410/showcase-visit.jpg)
+
+短片来自早期 Windows 版本。好友接受邀请后，两只桌宠就可以在同一张桌面上一起玩。
+
 ### 与大模型对话
 
 在「设置」中配置「大模型接口」，再从程序坞打开「聊天」。请自备 API 密钥，费用以所选服务商的计费规则为准。
