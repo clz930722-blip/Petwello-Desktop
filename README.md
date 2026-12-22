@@ -23,6 +23,19 @@
 **先装探窗，再点「加宠」导入 ZeroSeven 宠包。** Mac 公测版未经 Apple 公证。
 
 
+### Windows 初次见面 · First launch
+
+**装好只有程序坞？** 先看宠物库。库里还没有 ZeroSeven，就点程序坞的「加宠」，选原文件 `ZeroSeven-0.3.0.petpack`。已经有这只猫？选中它，再检查桌宠是否被隐藏。基础陪伴无需登录。
+
+**Only the Dock appeared?** The Windows app runs the player. The separate pet pack supplies ZeroSeven’s appearance and movements. Extract only the app ZIP. In the Dock, choose **加宠 (Add Pet)**, open the intact `.petpack` file and select ZeroSeven. You can switch to another compatible pack without reinstalling.
+
+> Windows x64 公测版 0.3.124.10 未签名。先核对官方 SHA-256。来源不明、校验不符或系统阻止时请停止安装。  
+> The Windows beta is unsigned. Verify the official SHA-256 first. Stop if the source is uncertain, the hash differs or Windows blocks installation.
+
+**[安装与校验步骤 · Setup and verification](WINDOW-WALK.md)**
+
+早期 Windows 原速实录 · Earlier Windows recordings at normal speed · [开饭 / Mealtime · 15 s](https://www.petwello.top/desktop-custom/life-12410/ZeroSeven-Feeding-R58.mp4) · [叫停与回望 / Stop and turn · 9 s](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-05-response.mp4)
+
 ### 跟着 ZeroSeven 过一天
 
 | [散步去](https://www.petwello.top/desktop-custom/life-12410/walk.jpg) | [开饭了 ▶](https://www.petwello.top/desktop-custom/life-12410/ZeroSeven-Feeding-R58.mp4) | [喝口水 ▶](https://www.petwello.top/desktop-custom/life-12410/ZeroSeven-Drinking-Dock.mp4) | [趴一会儿](https://www.petwello.top/desktop-custom/life-12410/rest.jpg) |
