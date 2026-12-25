@@ -46,6 +46,20 @@
 
 短片来自早期 Windows 版本。好友接受邀请后，两只桌宠就可以在同一张桌面上一起玩。
 
+### 叫停不是定格 · A stop is not a freeze-frame
+
+[观察 8.79 秒原速实录 · Watch the 8.79 s clip](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-05-response.mp4)
+
+| 原片时刻 · Time | 观察 · What to watch |
+| --- | --- |
+| 0.50 s | 旧版圆盘已显示「已叫停」，猫仍在侧向姿态。 / The stop acknowledgement is visible while the cat is still side-on. |
+| 4.50 s | 近景中仍在收步，前爪未完全落稳。 / The close-up still shows a finishing step. |
+| 5.50 s / 7.00 s | 脚下站稳，尾巴姿态仍在改变。 / The paws settle while the tail continues to change pose. |
+
+自然的收步不等于把最后一帧冻结。验收时可分别观察脚底落点、身体大小与亮度的连续性，以及停稳后的细微动作。原片有景别切换，不能把放大当作身体尺寸变化，也不能用这些时刻推算当前版本的指令延迟。以上为早期 Windows 公开展示，不是现版实装耗时或所有动作的保证。若反馈动作跳动，请附系统与版本、场景及一段连续录屏，并隐去个人信息。
+
+When reporting a jump or flicker, include the OS, app version, scene and a continuous screen recording with private details removed. This is an earlier Windows recording, not a release-wide latency benchmark.
+
 ### 七段经典实录
 
 早期 Windows 实录，片中为旧版圆盘，当前版本使用两级菜单。
