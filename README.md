@@ -80,6 +80,12 @@ When reporting a jump or flicker, include the OS, app version, scene and a conti
 
 在「设置」中配置「大模型接口」，再从程序坞打开「聊天」。请自备 API 密钥，费用以所选服务商的计费规则为准。
 
+**第一次用聊天 · Before your first message**
+
+- **密钥放哪儿？** 只填在「设置 → 大模型接口」。聊天框里只写问题。分享截图或反馈时，请先移除密钥和私人对话。
+- **可以试什么？** 比如「给正在窗边打盹的猫写一行不超过 12 个字的书签题词」。下图是 Windows 0.3.124.8 界面示例，文字为预写演示。
+- **Before you send** — Configure your own API key in Settings (设置 → 大模型接口), then open Chat (聊天) from the Dock. Your provider’s rates apply. Keep keys out of messages and screenshots. The image below uses prepared sample text.
+
 ![探窗聊天界面示例，文字为演示编写](https://www.petwello.top/desktop-custom/media/Petwello-Chat-1248.png)
 
 ### 宠灵占卜
