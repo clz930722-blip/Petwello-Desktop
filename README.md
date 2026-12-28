@@ -107,3 +107,16 @@ Meet ZeroSeven, a little desktop cat who lives on your desktop. Hover over the D
 
 Please [report bugs or share feedback](../../issues/new) with your OS and app version; remove private details from screenshots. This repository hosts public downloads and product documentation, not the application source code.
 
+
+
+### Watch the pause · 一起揭签
+
+[52 秒无声实录 / Silent demo · Windows 0.3.124.8](https://www.petwello.top/desktop-custom/media/Petwello-Oracle-1248.mp4)
+
+| 时间 / Time | 看哪里 | What to watch |
+| --- | --- | --- |
+| 00:18 | 猫停在签筒旁，等你点「一起揭签」。 | ZeroSeven waits for your click. |
+| 00:25 | 留意耳朵。它先歪头示意，竹签随后升起。 | Watch the ears tilt before the stick rises. |
+| 00:38 | 卷轴展开，看看《半盏新茶》里小猫的那句话。 | The scroll opens. The cat is worried about getting its paws wet. |
+
+宠物在忙时可直接点竹签。仅供娱乐。 / If your pet is busy, click the stick directly. For entertainment only.
