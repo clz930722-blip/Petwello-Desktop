@@ -120,3 +120,22 @@ Please [report bugs or share feedback](../../issues/new) with your OS and app ve
 | 00:38 | 卷轴展开，看看《半盏新茶》里小猫的那句话。 | The scroll opens. The cat is worried about getting its paws wet. |
 
 宠物在忙时可直接点竹签。仅供娱乐。 / If your pet is busy, click the stick directly. For entertainment only.
+
+### 猫还在动，脚还在走吗？ · Watch the paws
+
+[走走停停 · ZeroSeven’s walk](https://www.petwello.top/desktop-custom/zeroseven-classics/ZeroSeven-04-stroll.mp4) · 早期 Windows 原速实录 · Earlier Windows recording · 24 fps
+
+试着把手指停在屏幕上，标出前爪第一次落地的位置。再看一遍，这次只盯着尾巴。你会在同一秒按下暂停吗？
+
+| 时刻 / Time | 看脚下 / Watch the feet | 看姿态 / Watch the pose |
+| --- | --- | --- |
+| 0.00 → 3.00 s | 落脚点向左移 / Paw prints move left | 侧身迈步 / Side view, mid-stride |
+| 7.50 → 11.75 s | 脚下已站稳 / Paws settle | 转脸看向你 / ZeroSeven turns to face you |
+
+**逐帧复核**　从第 0 帧计数，3 秒对应第 72 帧，7.5 秒对应第 180 帧。看连续几步的落点，就能分清它在走路还是原地换姿势。第 282 帧是片尾，没拍到往回走的下一步。
+
+**Try it frame by frame.** At 24 fps, compare frames 0 and 72, then 180 and 282. Mark the paw contacts against a fixed point on your screen. The last frame shows eye contact. We’d need another step to see a walk back.
+
+[Windows x64 安装与校验 · Setup guide](WINDOW-WALK.md) · 未签名公测版，先核对 SHA-256，再安装控制器并导入独立宠包。The beta is unsigned. Verify the hashes, install the app and import the separate pet pack.
+
+你忙你的，你的它陪在桌面。
