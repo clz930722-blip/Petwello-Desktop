@@ -26,7 +26,7 @@ These early Windows clips were published on Dec 7, 2026. The exact build is unkn
 Run this read-only command in the folder containing the original MP4. Social platforms can re-encode videos and change both the frame count and the file digest.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.ZeroSeven-07-window.mp4'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\ZeroSeven-07-window.mp4'
 ```
 
 | 原片文件名 · Original | SHA-256 |
